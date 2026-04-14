@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Início</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #3498db, #2c3e50);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      margin-top: 100px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      color: #2c3e50;
+      width: 200px;
+      padding: 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: #ecf0f1;
+    }
+
+    .card h2 {
+      margin: 10px 0;
+    }
+
+    .emoji {
+      font-size: 40px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Bem-vindo ao USESTORE </h1>
+    <p>Gerencie seus produtos, clientes e pedidos de forma simples</p>
+
+    <div class="menu">
+      
+      <a href="produtos.html" class="card">
+        <div class="emoji">📦</div>
+        <h2>Produtos</h2>
+        <p>Gerenciar produtos</p>
+      </a>
+
+      <a href="clientes.html" class="card">
+        <div class="emoji">👤</div>
+        <h2>Clientes</h2>
+        <p>Gerenciar clientes</p>
+      </a>
+
+      <a href="pedidos.html" class="card">
+        <div class="emoji">🧾</div>
+        <h2>Pedidos</h2>
+        <p>Ver e criar pedidos</p>
+      </a>
+
+    </div>
+  </div>
+
+</body>
+</html>

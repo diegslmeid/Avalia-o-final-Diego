@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedidos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <nav>
+    <a href="Index.html">Início</a> |
+    <a href="produtos.html">Produtos</a> |
+    <a href="clientes.html">Clientes</a>
+  </nav>
+
+  <h2>Novo Pedido</h2>
+
+  <form id="formPedido">
+
+    <label for="selectCliente">Cliente:</label>
+    <select id="selectCliente" required>
+      <option value="">Selecione um cliente...</option>
+    </select>
+
+    <label for="selectProduto">Produto:</label>
+    <select id="selectProduto" required>
+      <option value="">Selecione um produto...</option>
+    </select>
+
+    <label for="quantidade">Quantidade:</label>
+    <input type="number" id="quantidade" value="1" min="1" required>
+
+    <label for="valorTotal">Valor Total (R$):</label>
+    <input type="number" id="valorTotal" step="0.01" readonly required>
+
+    <label for="selectStatus">Status:</label>
+    <select id="selectStatus" required>
+      <option value="Pendente">Pendente</option>
+      <option value="Pago">Pago</option>
+      <option value="Enviado">Enviado</option>
+      <option value="Cancelado">Cancelado</option>
+    </select>
+
+    <button id="btnFinalizar" type="submit">Finalizar Pedido</button>
+    <button type="button" id="btnCancelarPedido" style="display: none; background-color: red; color: white;">Cancelar</button>
+  </form>
+
+  <p id="mensagemPedido"></p>
+
+  <h3>Lista de Pedidos</h3>
+
+  <table border="1" id="tabelaPedidos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Cliente</th>
+        <th>Produto</th>
+        <th>Total (R$)</th>
+        <th>Status</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+</body>
+</html>
